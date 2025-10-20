@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ArticleController;
+use App\Http\Controllers\StudentController;
 
 /*
 |--------------------------------------------------------------------------
@@ -42,3 +43,7 @@ use App\Models\Article;
 Route::get('/articles/show/{article}', [ArticleController::class, 'show'])->name('articles.show');
 
 Route::resource('articles', ArticleController::class);
+
+Route::get('/products', [App\Http\Controllers\ProductController::class, 'index'])->name('products.index');
+
+Route::get('/students', [StudentController::class, 'index'])->name('students.index');
